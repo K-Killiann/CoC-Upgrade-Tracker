@@ -1,0 +1,1040 @@
+{
+  "1000000": {
+    "internal_id": 1000000,
+    "name": "Camp militaire",
+    "category": "Armee",
+    "max_level": 14
+  },
+  "1000001": {
+    "internal_id": 1000001,
+    "name": "Hôtel de ville",
+    "category": "Defense",
+    "max_level": 18
+  },
+  "1000002": {
+    "internal_id": 1000002,
+    "name": "Extracteur d'élixir",
+    "category": "Ressources",
+    "max_level": 18
+  },
+  "1000003": {
+    "internal_id": 1000003,
+    "name": "Réservoir d'élixir",
+    "category": "Ressources",
+    "max_level": 19
+  },
+  "1000004": {
+    "internal_id": 1000004,
+    "name": "Mine d'or",
+    "category": "Ressources",
+    "max_level": 18
+  },
+  "1000005": {
+    "internal_id": 1000005,
+    "name": "Réserve d'or",
+    "category": "Ressources",
+    "max_level": 19
+  },
+  "1000006": {
+    "internal_id": 1000006,
+    "name": "Caserne",
+    "category": "Armee",
+    "max_level": 19
+  },
+  "1000007": {
+    "internal_id": 1000007,
+    "name": "Laboratoire",
+    "category": "Armee",
+    "max_level": 16
+  },
+  "1000008": {
+    "internal_id": 1000008,
+    "name": "Canon",
+    "category": "Defense",
+    "max_level": 21
+  },
+  "1000009": {
+    "internal_id": 1000009,
+    "name": "Tour d'archères",
+    "category": "Defense",
+    "max_level": 21
+  },
+  "1000010": {
+    "internal_id": 1000010,
+    "name": "Rempart",
+    "category": "Murs",
+    "max_level": 19
+  },
+  "1000011": {
+    "internal_id": 1000011,
+    "name": "Tour de sorciers",
+    "category": "Defense",
+    "max_level": 17
+  },
+  "1000012": {
+    "internal_id": 1000012,
+    "name": "Défense antiaérienne",
+    "category": "Defense",
+    "max_level": 16
+  },
+  "1000013": {
+    "internal_id": 1000013,
+    "name": "Mortier",
+    "category": "Defense",
+    "max_level": 18
+  },
+  "1000014": {
+    "internal_id": 1000014,
+    "name": "Château de clan",
+    "category": "Defense",
+    "max_level": 14
+  },
+  "1000015": {
+    "internal_id": 1000015,
+    "name": "Cabane d'ouvrier",
+    "category": "Defense",
+    "max_level": 8
+  },
+  "1000019": {
+    "internal_id": 1000019,
+    "name": "Tesla camouflée",
+    "category": "Defense",
+    "max_level": 17
+  },
+  "1000020": {
+    "internal_id": 1000020,
+    "name": "Usine de sorts",
+    "category": "Armee",
+    "max_level": 10
+  },
+  "1000021": {
+    "internal_id": 1000021,
+    "name": "Arc-X",
+    "category": "Defense",
+    "max_level": 13
+  },
+  "1000023": {
+    "internal_id": 1000023,
+    "name": "Foreuse d'élixir noir",
+    "category": "Ressources",
+    "max_level": 12
+  },
+  "1000024": {
+    "internal_id": 1000024,
+    "name": "Réservoir d'élixir noir",
+    "category": "Ressources",
+    "max_level": 13
+  },
+  "1000026": {
+    "internal_id": 1000026,
+    "name": "Caserne noire",
+    "category": "Armee",
+    "max_level": 13
+  },
+  "1000027": {
+    "internal_id": 1000027,
+    "name": "Tour de l'enfer",
+    "category": "Defense",
+    "max_level": 12
+  },
+  "1000028": {
+    "internal_id": 1000028,
+    "name": "Propulseur d'air",
+    "category": "Defense",
+    "max_level": 7
+  },
+  "1000029": {
+    "internal_id": 1000029,
+    "name": "Usine de sorts noirs",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "1000031": {
+    "internal_id": 1000031,
+    "name": "Aigle artilleur",
+    "category": "Defense",
+    "max_level": 7
+  },
+  "1000032": {
+    "internal_id": 1000032,
+    "name": "Tour à bombes",
+    "category": "Defense",
+    "max_level": 13
+  },
+  "1000059": {
+    "internal_id": 1000059,
+    "name": "Atelier",
+    "category": "Armee",
+    "max_level": 9
+  },
+  "1000064": {
+    "internal_id": 1000064,
+    "name": "Cabane de B.O.B",
+    "category": "Defense",
+    "max_level": 1
+  },
+  "1000067": {
+    "internal_id": 1000067,
+    "name": "Catapulte",
+    "category": "Defense",
+    "max_level": 7
+  },
+  "1000068": {
+    "internal_id": 1000068,
+    "name": "Animalerie",
+    "category": "Armee",
+    "max_level": 12
+  },
+  "1000070": {
+    "internal_id": 1000070,
+    "name": "Forge",
+    "category": "Armee",
+    "max_level": 10
+  },
+  "1000071": {
+    "internal_id": 1000071,
+    "name": "Maison des héros",
+    "category": "Armee",
+    "max_level": 12
+  },
+  "1000072": {
+    "internal_id": 1000072,
+    "name": "Tour de sorts",
+    "category": "Defense",
+    "max_level": 4
+  },
+  "1000077": {
+    "internal_id": 1000077,
+    "name": "Monolithe",
+    "category": "Defense",
+    "max_level": 5
+  },
+  "1000084": {
+    "internal_id": 1000084,
+    "name": "Multi-tour d'archères",
+    "category": "Defense",
+    "max_level": 4
+  },
+  "1000085": {
+    "internal_id": 1000085,
+    "name": "Canon ricochant",
+    "category": "Defense",
+    "max_level": 4
+  },
+  "1000086": {
+    "internal_id": 1000086,
+    "name": "Tour de revanche",
+    "category": "Defense",
+    "max_level": 2
+  },
+  "1000089": {
+    "internal_id": 1000089,
+    "name": "Cracheur de feu",
+    "category": "Defense",
+    "max_level": 3
+  },
+  "1000093": {
+    "internal_id": 1000093,
+    "name": "Cabane d'apprenti",
+    "category": "Defense",
+    "max_level": 1
+  },
+  "1000097": {
+    "internal_id": 1000097,
+    "name": "Station d'artisanat",
+    "category": "Armee",
+    "max_level": 1
+  },
+  "1000102": {
+    "internal_id": 1000102,
+    "name": "Super tour de sorciers",
+    "category": "Defense",
+    "max_level": 2
+  },
+  "1000105": {
+    "internal_id": 1000105,
+    "name": "Sanctuaire des gardiens",
+    "category": "Defense",
+    "max_level": 1
+  },
+  "1000106": {
+    "internal_id": 1000106,
+    "name": "Caserne de troupes d'élite",
+    "category": "Armee",
+    "max_level": 11
+  },
+  "1000107": {
+    "internal_id": 1000107,
+    "name": "Tour piquante",
+    "category": "Defense",
+    "max_level": 1
+  },
+  "1000108": {
+    "internal_id": 1000108,
+    "name": "Tour d'artifice",
+    "category": "Defense",
+    "max_level": 2
+  },
+  "12000000": {
+    "internal_id": 12000000,
+    "name": "Bombe",
+    "category": "Pieges",
+    "max_level": 14
+  },
+  "12000001": {
+    "internal_id": 12000001,
+    "name": "Piège à ressort",
+    "category": "Pieges",
+    "max_level": 13
+  },
+  "12000002": {
+    "internal_id": 12000002,
+    "name": "Bombe géante",
+    "category": "Pieges",
+    "max_level": 12
+  },
+  "12000005": {
+    "internal_id": 12000005,
+    "name": "Bombe aérienne",
+    "category": "Pieges",
+    "max_level": 13
+  },
+  "12000006": {
+    "internal_id": 12000006,
+    "name": "Mine chercheuse",
+    "category": "Pieges",
+    "max_level": 8
+  },
+  "12000008": {
+    "internal_id": 12000008,
+    "name": "Piège squelettique",
+    "category": "Pieges",
+    "max_level": 5
+  },
+  "12000016": {
+    "internal_id": 12000016,
+    "name": "Piège tornade",
+    "category": "Pieges",
+    "max_level": 3
+  },
+  "28000000": {
+    "internal_id": 28000000,
+    "name": "Roi des barbares",
+    "category": "Heros",
+    "max_level": 105
+  },
+  "28000001": {
+    "internal_id": 28000001,
+    "name": "Reine des archères",
+    "category": "Heros",
+    "max_level": 105
+  },
+  "28000002": {
+    "internal_id": 28000002,
+    "name": "Grand gardien",
+    "category": "Heros",
+    "max_level": 80
+  },
+  "28000004": {
+    "internal_id": 28000004,
+    "name": "Championne royale",
+    "category": "Heros",
+    "max_level": 50
+  },
+  "28000006": {
+    "internal_id": 28000006,
+    "name": "Prince des gargouilles",
+    "category": "Heros",
+    "max_level": 90
+  },
+  "28000007": {
+    "internal_id": 28000007,
+    "name": "Duc dragon",
+    "category": "Heros",
+    "max_level": 30
+  },
+  "73000000": {
+    "internal_id": 73000000,
+    "name": "L.A.S.S.I",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000001": {
+    "internal_id": 73000001,
+    "name": "Yak costaud",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000002": {
+    "internal_id": 73000002,
+    "name": "Chouette électro",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000003": {
+    "internal_id": 73000003,
+    "name": "Licorne",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000004": {
+    "internal_id": 73000004,
+    "name": "Phénix",
+    "category": "Familiers",
+    "max_level": 10
+  },
+  "73000007": {
+    "internal_id": 73000007,
+    "name": "Lézard venimeux",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000008": {
+    "internal_id": 73000008,
+    "name": "Pelleteur",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000009": {
+    "internal_id": 73000009,
+    "name": "Givro",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000010": {
+    "internal_id": 73000010,
+    "name": "Renard spirituel",
+    "category": "Familiers",
+    "max_level": 10
+  },
+  "73000011": {
+    "internal_id": 73000011,
+    "name": "Méduse en colère",
+    "category": "Familiers",
+    "max_level": 15
+  },
+  "73000016": {
+    "internal_id": 73000016,
+    "name": "Atchoum",
+    "category": "Familiers",
+    "max_level": 10
+  },
+  "73000017": {
+    "internal_id": 73000017,
+    "name": "Corbeau avide",
+    "category": "Familiers",
+    "max_level": 10
+  },
+  "4000000": {
+    "internal_id": 4000000,
+    "name": "Barbare",
+    "category": "Armee",
+    "max_level": 13
+  },
+  "4000001": {
+    "internal_id": 4000001,
+    "name": "Archère",
+    "category": "Armee",
+    "max_level": 14
+  },
+  "4000002": {
+    "internal_id": 4000002,
+    "name": "Gobelin",
+    "category": "Armee",
+    "max_level": 10
+  },
+  "4000003": {
+    "internal_id": 4000003,
+    "name": "Géant",
+    "category": "Armee",
+    "max_level": 14
+  },
+  "4000004": {
+    "internal_id": 4000004,
+    "name": "Sapeur",
+    "category": "Armee",
+    "max_level": 14
+  },
+  "4000005": {
+    "internal_id": 4000005,
+    "name": "Ballon",
+    "category": "Armee",
+    "max_level": 13
+  },
+  "4000006": {
+    "internal_id": 4000006,
+    "name": "Sorcier",
+    "category": "Armee",
+    "max_level": 14
+  },
+  "4000007": {
+    "internal_id": 4000007,
+    "name": "Guérisseuse",
+    "category": "Armee",
+    "max_level": 11
+  },
+  "4000008": {
+    "internal_id": 4000008,
+    "name": "Dragon",
+    "category": "Armee",
+    "max_level": 13
+  },
+  "4000009": {
+    "internal_id": 4000009,
+    "name": "P.E.K.K.A",
+    "category": "Armee",
+    "max_level": 13
+  },
+  "4000010": {
+    "internal_id": 4000010,
+    "name": "Serviteur",
+    "category": "Armee",
+    "max_level": 14
+  },
+  "4000011": {
+    "internal_id": 4000011,
+    "name": "Chevaucheur de cochon",
+    "category": "Armee",
+    "max_level": 15
+  },
+  "4000012": {
+    "internal_id": 4000012,
+    "name": "Valkyrie",
+    "category": "Armee",
+    "max_level": 12
+  },
+  "4000013": {
+    "internal_id": 4000013,
+    "name": "Golem",
+    "category": "Armee",
+    "max_level": 15
+  },
+  "4000015": {
+    "internal_id": 4000015,
+    "name": "Sorcière",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "4000017": {
+    "internal_id": 4000017,
+    "name": "Molosse de lave",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "4000022": {
+    "internal_id": 4000022,
+    "name": "Bouliste",
+    "category": "Armee",
+    "max_level": 10
+  },
+  "4000023": {
+    "internal_id": 4000023,
+    "name": "Bébé dragon",
+    "category": "Armee",
+    "max_level": 12
+  },
+  "4000024": {
+    "internal_id": 4000024,
+    "name": "Mineur",
+    "category": "Armee",
+    "max_level": 12
+  },
+  "4000051": {
+    "internal_id": 4000051,
+    "name": "Démolisseur",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000052": {
+    "internal_id": 4000052,
+    "name": "Dirigeable de combat",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000053": {
+    "internal_id": 4000053,
+    "name": "Yéti",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "4000058": {
+    "internal_id": 4000058,
+    "name": "Golem de glace",
+    "category": "Armee",
+    "max_level": 9
+  },
+  "4000059": {
+    "internal_id": 4000059,
+    "name": "Électro-dragon",
+    "category": "Armee",
+    "max_level": 9
+  },
+  "4000062": {
+    "internal_id": 4000062,
+    "name": "Broyeur de pierres",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000065": {
+    "internal_id": 4000065,
+    "name": "Dragon chevaucheur",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000075": {
+    "internal_id": 4000075,
+    "name": "Caserne de siège",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000082": {
+    "internal_id": 4000082,
+    "name": "Chasseresse de têtes",
+    "category": "Armee",
+    "max_level": 4
+  },
+  "4000087": {
+    "internal_id": 4000087,
+    "name": "Lance-bûches",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000091": {
+    "internal_id": 4000091,
+    "name": "Lance-flammes",
+    "category": "Armee",
+    "max_level": 5
+  },
+  "4000092": {
+    "internal_id": 4000092,
+    "name": "Foreuse de combat",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000095": {
+    "internal_id": 4000095,
+    "name": "Électro-titane",
+    "category": "Armee",
+    "max_level": 5
+  },
+  "4000097": {
+    "internal_id": 4000097,
+    "name": "Apprenti gardien",
+    "category": "Armee",
+    "max_level": 4
+  },
+  "4000110": {
+    "internal_id": 4000110,
+    "name": "Chevaucheuse de racine",
+    "category": "Armee",
+    "max_level": 4
+  },
+  "4000123": {
+    "internal_id": 4000123,
+    "name": "Druide",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "4000132": {
+    "internal_id": 4000132,
+    "name": "Cyclope",
+    "category": "Armee",
+    "max_level": 4
+  },
+  "26000000": {
+    "internal_id": 26000000,
+    "name": "Sort de foudre",
+    "category": "Armee",
+    "max_level": 13
+  },
+  "26000001": {
+    "internal_id": 26000001,
+    "name": "Sort de guérison",
+    "category": "Armee",
+    "max_level": 12
+  },
+  "26000002": {
+    "internal_id": 26000002,
+    "name": "Sort de rage",
+    "category": "Armee",
+    "max_level": 7
+  },
+  "26000003": {
+    "internal_id": 26000003,
+    "name": "Sort de saut",
+    "category": "Armee",
+    "max_level": 5
+  },
+  "26000005": {
+    "internal_id": 26000005,
+    "name": "Sort de gel",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "26000009": {
+    "internal_id": 26000009,
+    "name": "Sort de poison",
+    "category": "Armee",
+    "max_level": 12
+  },
+  "26000010": {
+    "internal_id": 26000010,
+    "name": "Sort de séisme",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "26000011": {
+    "internal_id": 26000011,
+    "name": "Sort de précipitation",
+    "category": "Armee",
+    "max_level": 7
+  },
+  "26000016": {
+    "internal_id": 26000016,
+    "name": "Sort de clonage",
+    "category": "Armee",
+    "max_level": 9
+  },
+  "26000017": {
+    "internal_id": 26000017,
+    "name": "Sort de squelettes",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "26000028": {
+    "internal_id": 26000028,
+    "name": "Sort de chauves-souris",
+    "category": "Armee",
+    "max_level": 8
+  },
+  "26000035": {
+    "internal_id": 26000035,
+    "name": "Sort d'invisibilité",
+    "category": "Armee",
+    "max_level": 4
+  },
+  "26000053": {
+    "internal_id": 26000053,
+    "name": "Sort de rappel",
+    "category": "Armee",
+    "max_level": 7
+  },
+  "26000070": {
+    "internal_id": 26000070,
+    "name": "Sort de racines",
+    "category": "Armee",
+    "max_level": 5
+  },
+  "26000098": {
+    "internal_id": 26000098,
+    "name": "Sort de réanimation",
+    "category": "Armee",
+    "max_level": 5
+  },
+  "26000109": {
+    "internal_id": 26000109,
+    "name": "Sort de bloc de glace",
+    "category": "Armee",
+    "max_level": 6
+  },
+  "26000120": {
+    "internal_id": 26000120,
+    "name": "Sort de totem",
+    "category": "Armee",
+    "max_level": 4
+  },
+  "90000000": {
+    "internal_id": 90000000,
+    "name": "Poupée de barbare",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000001": {
+    "internal_id": 90000001,
+    "name": "Fiole de rage",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000002": {
+    "internal_id": 90000002,
+    "name": "Poupée d'archère",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000003": {
+    "internal_id": 90000003,
+    "name": "Fiole d'invisibilité",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000004": {
+    "internal_id": 90000004,
+    "name": "Grimoire éternel",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000005": {
+    "internal_id": 90000005,
+    "name": "Gemme de vie",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000006": {
+    "internal_id": 90000006,
+    "name": "Bouclier chercheur",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000007": {
+    "internal_id": 90000007,
+    "name": "Gemme royale",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000008": {
+    "internal_id": 90000008,
+    "name": "Bottes sismiques",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000009": {
+    "internal_id": 90000009,
+    "name": "Poupée de chevaucheur",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000010": {
+    "internal_id": 90000010,
+    "name": "Gantelet géant",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000011": {
+    "internal_id": 90000011,
+    "name": "Moustache vampirique",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000012": {
+    "internal_id": 90000012,
+    "name": "Fiole de précipitation",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000013": {
+    "internal_id": 90000013,
+    "name": "Lance à roquettes",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000014": {
+    "internal_id": 90000014,
+    "name": "Ballon piquant",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000015": {
+    "internal_id": 90000015,
+    "name": "Flèche gelée",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000016": {
+    "internal_id": 90000016,
+    "name": "Flèche de monolithe",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000017": {
+    "internal_id": 90000017,
+    "name": "Flèche géante",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000019": {
+    "internal_id": 90000019,
+    "name": "Torche héroïque",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000020": {
+    "internal_id": 90000020,
+    "name": "Poupée de guérisseuse",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000022": {
+    "internal_id": 90000022,
+    "name": "Boule de feu",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000024": {
+    "internal_id": 90000024,
+    "name": "Gemme de rage",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000032": {
+    "internal_id": 90000032,
+    "name": "Bracelet serpentin",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000034": {
+    "internal_id": 90000034,
+    "name": "Grimoire de guérison",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000035": {
+    "internal_id": 90000035,
+    "name": "Couronne sombre",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000039": {
+    "internal_id": 90000039,
+    "name": "Miroir magique",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000040": {
+    "internal_id": 90000040,
+    "name": "Bottes électro",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000041": {
+    "internal_id": 90000041,
+    "name": "Poupée de roquet de lave",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000042": {
+    "internal_id": 90000042,
+    "name": "Poupée d'hommes de main",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000043": {
+    "internal_id": 90000043,
+    "name": "Orbe sombre",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000044": {
+    "internal_id": 90000044,
+    "name": "Pantalon en métal",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000047": {
+    "internal_id": 90000047,
+    "name": "Haltère en fer",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000048": {
+    "internal_id": 90000048,
+    "name": "Figurine articulée",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000049": {
+    "internal_id": 90000049,
+    "name": "Gourdin météorique",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000050": {
+    "internal_id": 90000050,
+    "name": "Flocon givré",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000051": {
+    "internal_id": 90000051,
+    "name": "Cheval bâton",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000052": {
+    "internal_id": 90000052,
+    "name": "Cœur de feu",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000053": {
+    "internal_id": 90000053,
+    "name": "Jetpack à roquettes",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000056": {
+    "internal_id": 90000056,
+    "name": "Foudroyeur étourdissant",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000057": {
+    "internal_id": 90000057,
+    "name": "Souffleuse de flammes",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000059": {
+    "internal_id": 90000059,
+    "name": "Crocs électro",
+    "category": "Equipements",
+    "max_level": 18
+  },
+  "90000060": {
+    "internal_id": 90000060,
+    "name": "Jeu de cartes de revanche",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000061": {
+    "internal_id": 90000061,
+    "name": "Pendentif de portail",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000062": {
+    "internal_id": 90000062,
+    "name": "Hache de blizzard",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "90000063": {
+    "internal_id": 90000063,
+    "name": "Broche de bouclier",
+    "category": "Equipements",
+    "max_level": 27
+  },
+  "93000000": {
+    "internal_id": 93000000,
+    "name": "Apprenti ouvrier",
+    "category": "Assistants",
+    "max_level": 8
+  },
+  "93000001": {
+    "internal_id": 93000001,
+    "name": "Assistant de laboratoire",
+    "category": "Assistants",
+    "max_level": 12
+  },
+  "93000002": {
+    "internal_id": 93000002,
+    "name": "Alchimiste",
+    "category": "Assistants",
+    "max_level": 7
+  },
+  "93000003": {
+    "internal_id": 93000003,
+    "name": "Orpailleur",
+    "category": "Assistants",
+    "max_level": 7
+  }
+}
