@@ -1,0 +1,18 @@
+# Environnement virtuel et cache Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables d'environnement et données personnelles
+.env
+village_export.json
+data/village.db
+data/*.sqlite
+data/*.db
+
+# Tests et IDE
+.pytest_cache/
+.vscode/
+.idea/
